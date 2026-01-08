@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./src/css/output.css" rel="stylesheet">
+  <title>BUSY BAR - Landing Page Tailwind</title>
+</head>
+<body class="relative">
+
+  <!-- VIDEO EN ARRIÈRE-PLAN -->
+  <video
+    src="./src/assets/images/welcome.mp4"
+    autoplay
+    loop
+    muted
+    playsinline
+    class="absolute top-0 left-0 w-full h-full object-cover -z-10">
+  </video>
+
+  <!-- CONTENU -->
+  <main class="relative z-10 max-w-6xl mx-auto px-6 min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="flex items-center justify-between py-6">
+      <nav>
+        <ul class="flex gap-6 text-gray-600 items-center">
+          <li class="font-bold text-black">BUSY Bar</li>
+          <li><a href="#" class="underline hover:text-orange-500">Boutique</a></li>
+          <li><a href="#" class="underline hover:text-orange-500">Téléchargement</a></li>
+          <li><a href="#" class="underline hover:text-orange-500">Blog</a></li>
+        </ul>
+      </nav>
+
+      <a href="#">
+        <img
+          src="./src/assets/images/badge.svg"
+          alt="badge"
+          class="w-52 grayscale hover:grayscale-0 transition hover:-translate-y-1">
+      </a>
+    </header>
+
+    <!-- HERO (CENTRÉ VERTICALEMENT) -->
+    <section class="mx-auto mt-[50vh] text-lg flex flex-col max-w-[500px]">
+      <p>
+        <span class="font-bold">BUSY Bar</span> est un dispositif multi-outil de productivité avec un écran LED pixelisé.
+        Minuteur de concentration avec fonction de blocage des distractions sur votre téléphone et PC.
+        Entièrement personnalisable, open-source et prêt pour la maison connectée.
+      </p>
+
+      <button
+        class="btn">
+        Acheter
+      </button>
+    </section>
+
+    <!-- FONCTIONNALITÉS (EN BAS) -->
+    <section class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-4 gap-6 mt-32 text-sm opacity-50">
+      <div class="flex items-start gap-3">
+        <img src="./src/assets/images/feature-one.svg" alt="" class="w-14">
+        <div>
+          <h3 class="text-lg font-semibold mb-1">Outil de productivité</h3>
+          <p>Blocage des distractions, message BUSY, minuteur, synchronisation multiplateforme</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-3">
+        <img src="./src/assets/images/feature-two.svg" alt="" class="w-14">
+        <div>
+          <h3 class="text-lg font-semibold mb-1">Application & intégrations</h3>
+          <p>Bibliothèque d’apps, intégrations calendrier, appels et outils tiers</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-3">
+        <img src="./src/assets/images/feature-three.svg" alt="" class="w-14">
+        <div>
+          <h3 class="text-lg font-semibold mb-1">Maison connectée</h3>
+          <p>Compatible Google Home & Apple Home via Matter</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-3">
+        <img src="./src/assets/images/feature-four.svg" alt="" class="w-14">
+        <div>
+          <h3 class="text-lg font-semibold mb-1">Pour développeurs</h3>
+          <p>API HTTP, SDK open-source, Python / Go / JS, MQTT</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+
+
+
+
+</body>
+
+</html>

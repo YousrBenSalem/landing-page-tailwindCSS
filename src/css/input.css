@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@theme{
+    --color-primary : blue;
+    --color-secondary: maganta;
+}
+@custom-variant dark (&:where(.dark, .dark *));
+/* Modifier le style par défaut */
+/* @layer base {
+    a {
+        text-decoration: underline;
+        color: blue;
+    }
+} */
+/* Créer un composant */
+@layer components{
+    .btn {
+        @apply mt-10 bg-orange-500 text-white px-14 py-4 rounded-lg hover:bg-black transition duration-300 mx-auto
+    }
+}
+
+/* Créer une classe utilitaire */
+@utility flex-centered {
+    @apply flex justify-center items-center
+}
